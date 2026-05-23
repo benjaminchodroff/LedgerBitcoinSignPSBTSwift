@@ -1,0 +1,40 @@
+## Swift Package Manager
+.build/
+Packages/
+Package.resolved
+*.xcodeproj
+*.swiftpm/
+.swiftpm/
+
+## Xcode
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+## IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+## Local development
+*.local
+.env
